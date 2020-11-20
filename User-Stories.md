@@ -1,4 +1,4 @@
-# Here are some use cases we see for our Sentiment Analysis Tool
+# Potential use cases for our Sentiment Analysis Tool
 
 As a casual user, I want to search for popular words and phrases, so I can get a better idea of what's happening on the internet today.
 
