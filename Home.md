@@ -12,4 +12,4 @@ This project is a sentiment analysis and aggregation web application. Users can 
 
 ## Project Description
 
-Need to fill in a description...
+TODO
