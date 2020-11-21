@@ -1,10 +1,13 @@
 # Welcome to the Sentiment Analysis Tool wiki!
 
 ## Team Members
+
 - Coleman Lyski | University of Cincinnati Computer Science | lyskicj@mail.uc.edu
 - Jeet Shah | University of Cincinnati Computer Science | shahjt@mail.uc.edu
 - Tim McCabe | University of Cincinnati Computer Science | mccabetp@mail.uc.edu
 - Dr. Ali Minai | University of Cincinnati Advisor | ali.minai@uc.edu
+
+Learn more about us on the [Professional Biographies](https://github.com/iamcoleman/senior-design/wiki/Professional-Biographies) Wiki page.
 
 ## Project Abstract
 
