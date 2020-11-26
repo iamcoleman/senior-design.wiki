@@ -2,6 +2,8 @@
 
 All of our project code can be found on the [main page of our repository](https://github.com/iamcoleman/senior-design).
 
+To view which tasks we have already completed, you can view our [Tasks, Timeline, and Effort Matrix](https://github.com/iamcoleman/senior-design/wiki/Project-Tasks,-Timeline,-and-Effort-Matrix) page, or watch our [first semester presentation](https://github.com/iamcoleman/senior-design/wiki/First-Semester-Presentation).
+
 ## Research for the project
 
 We have various documents that have been used to collect information regarding the design and development of our application:
