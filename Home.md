@@ -15,4 +15,4 @@ This project is a sentiment analysis and aggregation web application. Users can 
 
 ## Project Description
 
-TODO
+Nowadays, there is more data than ever. Social media has produced a large amount of textual data that can be simplified using sentiment analysis. Through this project, we hope to answer users' questions regarding key trends in different industries through an in depth analysis of social media usage. This will be a full-stack web application with an interactive user-interface as well as Sentiment Analysis logic powering it from the back-end. There is also an established connection with multiple social media sites through a custom API. The interface comes with a dashboard that will show where top trends lie and growth can be improved as well. 
