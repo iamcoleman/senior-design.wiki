@@ -6,7 +6,7 @@
 
 ### Co-op Work Experience
 
-**Teradata** - Software Engineer Intern - *May 2020 to Present*
+**Teradata** - Software Engineer Intern - *May 2020 to Dec. 2020*
 * Developed a web based application that enables employees of Teradata to leverage all the analytic tools that we sell to our customers.
 * The application is written in Angular and is deployed to a Kubernetes cluster. I used many different technologies and languages while developing this application including: Angular, JavaScript/TypeScript, HTML/CSS, Node.js, Teradata SQL, Docker, Kubernetes, and Go.
 * I worked closely with both engineering teams and business-minded teams, often acting as the bridge between the two.
