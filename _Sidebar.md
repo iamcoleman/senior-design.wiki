@@ -7,7 +7,7 @@
     * [Design Diagrams](https://github.com/iamcoleman/senior-design/wiki/Design-Diagrams)
     * [Project Tasks](https://github.com/iamcoleman/senior-design/wiki/Project-Tasks,-Timeline,-and-Effort-Matrix)
     * [First Semester Presentation](https://github.com/iamcoleman/senior-design/wiki/First-Semester-Presentation)
-* [Final Design Report]()
+* [Final Design Report](https://github.com/iamcoleman/senior-design/blob/master/Senior%20Design%20Assignments/Final%20Report/Final_Report.md)
     * [Abstract and Description](https://github.com/iamcoleman/senior-design/wiki#project-abstract)
     * [Test Plan]()
     * [User Manual]()
